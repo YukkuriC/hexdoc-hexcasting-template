@@ -1,3 +1,9 @@
+# Cheat Sheet
+- `pip install uv`
+- `uvx copier copy gh:YukkuriC/hexdoc-hexcasting-template .`
+* `uv sync`
+* `uv run hexdoc serve`
+
 # hexdoc-hexcasting-template
 Copier template for adding a hexdoc plugin to a Hex Casting addon.
 

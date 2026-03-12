@@ -23,6 +23,7 @@ mod_description:
 github_user:
   type: str
   help: GitHub username
+  default: YukkuriC
   validator: |
     {%- import "macros/validators.jinja" as validators -%}
     {{- validators.not_empty(github_user) -}}
@@ -56,7 +57,7 @@ patchouli_book_id:
 gradle_mod_version_key:
   type: str
   help: Key in gradle.properties that contains your mod's version number
-  default: modVersion
+  default: mod_version_base
 
 minecraft_version_in_mod_version:
   type: bool
@@ -112,7 +113,7 @@ forge_path:
 pattern_registry_path:
   type: str
   help: Path to the file where your patterns are registered (relative to {{ common_path~'/' if multiloader }}src/)
-  default: main/java/io/github/{{ github_user|lower }}/{{ modid }}/registry/{{ classname }}Patterns.java
+  default: main/java/io/{{ github_user|lower }}/{{ modid }}/actions/{{ classname }}Actions.kt
 
 # advanced
 
