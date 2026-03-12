@@ -1,7 +1,7 @@
 # Cheat Sheet
 - `pip install uv`
 - `uvx copier copy gh:YukkuriC/hexdoc-hexcasting-template .`
-* `uv sync`
+* `uv sync --index-strategy unsafe-best-match`
 * `uv run hexdoc serve`
 
 # hexdoc-hexcasting-template
